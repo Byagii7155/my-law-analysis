@@ -375,7 +375,85 @@
       </div>
     </div>
   </header>
+<div class="hero-stat-card" onclick="openAiRagSection()" style="cursor:pointer;">
+          <div class="hero-stat-num">AI / RAG</div>
+          <div class="hero-stat-desc">Шүүхийн шийдвэр задлан шинжлэх (AI / RAG) программ — 14 элементээр задлах систем</div>
+        </div>
+      </div>
+    </div>
+  </header>
 
+  <main class="page-grid">
+
+    <!-- Шүүхийн шийдвэр задлан шинжлэх (AI / RAG) программ -->
+    <section class="content-section" id="ai-rag-program">
+      <div class="section-header" style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:12px;">
+        <div>
+          <span class="section-tag">ПРАКТИК ХЭРЭГЛЭЭ · АВТОМАТ ШИНЖИЛГЭЭ</span>
+          <h2 class="section-title">Шүүхийн шийдвэр задлан шинжлэх (AI / RAG) программ</h2>
+          <p class="section-lede">
+            5 үндсэн хэсэг, 14 элементийн аргачлалыг бодит шүүхийн шийдвэрт хэрэглэх локал веб апп ба RAG шинжилгээний систем.
+          </p>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a href="http://127.0.0.1:8000" target="_blank" rel="noopener noreferrer"
+             style="padding:8px 14px; background:var(--primary); color:var(--on-primary); text-decoration:none; border-radius:var(--radius-sm); font-size:0.875rem; font-weight:600;">
+            Локал вэб апп нээх (127.0.0.1:8000)
+          </a>
+          <a href="https://github.com/Byagii7155/admin-law-rag-app" target="_blank" rel="noopener noreferrer"
+             style="padding:8px 14px; background:var(--surface-container); color:var(--primary); border:1px solid var(--outline-variant); text-decoration:none; border-radius:var(--radius-sm); font-size:0.875rem; font-weight:600;">
+            GitHub код үзэх
+          </a>
+        </div>
+      </div>
+
+      <p>
+        Энэхүү программ нь <strong>5 бүлэг, 14 элементийн</strong> аргачлалыг бодит шүүхийн шийдвэрт хэрэглэх зориулалттай. Шүүхийн шийдвэрийн бүрэн текстийг оруулахад 14 элементээр бүтэцчилэн шинжилж, үр дүнг <code>outputs/</code> хавтаст <code>.md</code> файл хэлбэрээр хадгална.
+      </p>
+
+      <div class="comparative-grid">
+        <div class="comparative-card">
+          <div class="comparative-head">
+            <h3 class="comparative-title">1. Оролт ба UTF-8 интерфейс</h3>
+            <span class="comparative-pill">FastAPI · 8000</span>
+          </div>
+          <p class="comparative-desc">
+            Шүүхийн шат, эх сурвалж болон шийдвэрийн текстийг кирилл тэмдэгтийн алдаагүй хүлээн авч боловсруулна.
+          </p>
+        </div>
+
+        <div class="comparative-card">
+          <div class="comparative-head">
+            <h3 class="comparative-title">2. 14 элементийн задлал</h3>
+            <span class="comparative-pill">5 Бүлэг · 14 Элемент</span>
+          </div>
+          <p class="comparative-desc">
+            Танилцуулах, үйл явдал, шийдвэрлэсэн байдал, дүн шинжилгээ, эх сурвалж гэсэн бүтцээр эрх зүйн дүн шинжилгээний ноорог гаргана.
+          </p>
+        </div>
+
+        <div class="comparative-card">
+          <div class="comparative-head">
+            <h3 class="comparative-title">3. Туршилтын жишээ</h3>
+            <span class="comparative-pill">128/ШШ2025/0374</span>
+          </div>
+          <p class="comparative-desc">
+            Захиргааны хэргийн бодит шийдвэр дээр туршиж, үр дүнг <code>.md</code> тайлан болгон экспортлох урсгалыг баталгаажуулсан.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    function openAiRagSection() {
+      const el = document.getElementById("ai-rag-program");
+      if (el) {
+        el.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+  </script>
   <main class="page-grid">
 
     <!-- I. Foundational Concepts & Theory Section -->
